@@ -1,0 +1,33 @@
+# Candidates — One-Sentence Moon Restaurant Review v2
+# Gate: 1-240 characters, one sentence, a review of the Moon as a restaurant.
+# Standing v1 (01a2480a-dce6-77bd-986e-db92533ea74a, R1 #299/1959, 0.603792, 218 chars):
+# "As a retired Michelin inspector, I rate the Moon's only restaurant two stars: the cheese course is literally the floor, the wine list is recycled water, and the $12,000 bill still felt cheap for an Earthrise like that."
+# v1 weakness: stacks 3 separate gags + the cheese-is-the-floor cliche.
+#
+# WINNER: M1 (192 chars)
+M1: Two stars: the soup arrived as a perfect sphere hovering over the bowl, the waiter chased it with a net for twenty minutes, and I have never been so entertained by a meal I never actually ate.
+# RUNNER-UP: M2 (172 chars)
+M2: I give the Moon's only restaurant one star because the sommelier uncorked a 1969 vintage, poured it, and watched it boil away in the vacuum before it ever touched my glass.
+M3 (166): Three stars: the dining room has the best view in the solar system and the worst bread, a grey pebble the waiter called sourdough that I have been chewing ever since.
+M4 (176): One star: dinner took four hours because the chef insists on growing every herb in the crater garden, and the only thing that arrived on time was the bill, stamped in moondust.
+M5 (196): Two stars for the restaurant on the Moon, where the tasting menu is seven courses of dust in seven shades of grey and the waiter still asks, with a straight face, if I would like the wine pairing.
+M6 (211): I rate the Moon's only restaurant zero stars: the maitre d' seated us in a crater, the bread was a rock, and the dessert menu listed only one item, more rock, at a price that required a second mortgage on Earth.
+M7 (170): Four stars: the chef does one thing, a slow-roasted regolith stew, and does it so well that I forgot I was eating the ground I was standing on until the bill reminded me.
+M8 (156): One star, because the restaurant's signature dish is moon rock soup, the spoon floats away the moment you lift it, and the waiter charges you for the spoon.
+M9 (187): Two stars: the dining room is silent, the staff communicate in hand signals, and the food is so light it drifts off the plate, which the waiter calls atmosphere and I call lunch escaping.
+M10 (188): The Moon's only restaurant gets three stars from me: the Earthrise from table twelve is the finest sight in dining, and the soup is the finest dust I have ever been charged $400 to inhale.
+M11 (167): One star: I booked the window table six months ahead, flew 384,400 kilometres, and was served a tasting menu that tasted, course after course, of the same grey pebble.
+M12 (155): Two stars: the waiter in the Moon restaurant refills your water by wringing out your towel, the bread is freeze-dried, and the tip is calculated in oxygen.
+M13 (193): I give the Moon's only restaurant four stars, because the chef's crater-grown mushrooms taste of nothing on Earth, the room is dead quiet, and the silence is the best seasoning I have ever had.
+M14 (199): Zero stars: the Moon restaurant's famous cheese board is a slab of the floor, the waiter sawed me a slice with a geology hammer, and I am still waiting for the second course, which is also the floor.
+M15 (203): Three stars for the Moon's only restaurant, where dinner is served in total silence under a black sky, the chef plates dust like it is caviar, and the Earthrise is the only course that never disappoints.
+#
+# Pairwise tournament (head-to-head vs v1, then finalists vs each other)
+# Beat v1: M1, M2, M3, M4, M5, M6, M7, M8, M9, M10, M11, M13, M15
+# Lost to v1: M12, M14
+# Final: M1 > M2 > M9 > M11/M5
+# Winner M1: single low-gravity conceit carried through three beats (sphere soup,
+# net chase, entertained by a meal never eaten) — freshest joke, strongest
+# commitment to the conceit, and a real verdict. Runner-up M2: the 1969 vintage
+# boiling away in vacuum is the sharpest single image, but it is one beat where
+# M1 is three.
