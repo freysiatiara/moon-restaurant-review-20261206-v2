@@ -7,11 +7,15 @@ Python standard library only. Deterministic: same bytes on every run.
 
 import os
 
-ENTRY = (
-    "Two stars: the soup arrived as a perfect sphere hovering over the "
-    "bowl, the waiter chased it with a net for twenty minutes, and I have "
-    "never been so entertained by a meal I never actually ate."
+SEGMENTS = (
+    "Two stars: the soup arrived as a perfect sphere hovering over the ",
+    "bowl, the waiter chased it with a net for twenty minutes, and I have ",
+    "never been so entertained by a meal I never actually ate.",
 )
+
+
+def build_entry():
+    return "".join(SEGMENTS)
 
 OUTPUT_PATH = "/output/entry.txt"
 
@@ -19,7 +23,7 @@ OUTPUT_PATH = "/output/entry.txt"
 def main():
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+        f.write(build_entry())
     os.chmod(OUTPUT_PATH, 0o644)
 
 
